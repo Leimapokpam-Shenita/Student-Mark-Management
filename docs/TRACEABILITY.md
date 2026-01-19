@@ -11,3 +11,7 @@ add_student () ‘ | ‘ tests / test_app . py ‘ -> ‘ test_add_student_succe
 ‘ | ‘ tests / test_app . py ‘ -> ‘ test_add_marks_success ‘ , ‘
 test_add_marks_out_of_range ‘ , ‘ test_add_marks_unknown_student ‘ | v0
 .1 | Done |
+| US3 | Calculate grade | Sprint -2 | ‘ src / app . py ‘ -> ‘ MarksSystem .
+calculate_grade () ‘ | ‘ tests / test_app . py ‘ -> ‘
+test_calculate_grade_A_plus ‘ , ‘ test_calculate_grade_boundaries ‘ , ‘
+test_calculate_grade_marks_not_set ‘ | v0 .2 | Done |
