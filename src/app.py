@@ -26,13 +26,33 @@ class MarksSystem :
   if marks is None :
    raise ValueError(" marks not set ")
   if marks >= 90:
-   return " A +"
+   return "A+"
   if marks >= 80:
-   return " A "
+   return "A"
   if marks >= 70:
-   return " B "
+   return "B"
   if marks >= 60:
-   return " C "
+   return "C"
   if marks >= 50:
-   return " D "
-  return " F "
+   return "D"
+  return "F"
+ def generate_report(self)-> str:
+  lines = ["ROLL\tNAME\tMARKS\tGRADE"]
+
+  for roll_no, student in self.students.items():
+   name = student.name.strip()
+
+   if student.marks is None:
+    marks_str = "-"
+    grade = "-"
+   else:
+    marks_str = (
+     str(int(student.marks))
+     if float(student.marks).is_integer()
+     else str(student.marks)
+    )
+    grade = self.calculate_grade(roll_no).strip()
+
+   lines.append(f"{roll_no}\t{name}\t{marks_str}\t{grade}")
+  return "\n".join(lines)
+ 

@@ -15,3 +15,7 @@ test_add_marks_out_of_range ‘ , ‘ test_add_marks_unknown_student ‘ | v0
 calculate_grade () ‘ | ‘ tests / test_app . py ‘ -> ‘
 test_calculate_grade_A_plus ‘ , ‘ test_calculate_grade_boundaries ‘ , ‘
 test_calculate_grade_marks_not_set ‘ | v0 .2 | Done |
+| US4 | Generate report | Sprint -3 | ‘ src / app . py ‘ -> ‘ MarksSystem .
+generate_report () ‘ | ‘ tests / test_app . py ‘ -> ‘
+test_generate_report_header ‘ , ‘ test_generate_report_contains_student
+‘ | v0 .3 | Done |
